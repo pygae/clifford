@@ -45,14 +45,17 @@ class TestPGA:
         assert L == -(4^e01) + (3^e02) - (1^e12) - (4^e13) + (3^e23)
 
     def test_no_crash(self):
-        """ TODO: This doesn't actually do any asserts! """
+        """ Test that PGA operations work as expected and check assertions """
         layout = self.layout
         blades = layout.blades
         print(blades)
 
         # A rotor (Euclidean line) and translator (Ideal line)
         def rotor(angle, line):
-            return math.cos(angle/2.0) + math.sin(angle/2.0)*line.normal()
+            # A rotor should have unit magnitude
+            res = math.cos(angle/2.0) + math.sin(angle/2.0)*line.normal()
+            assert abs(res * ~res - 1) < 1e-10
+            return res
 
         def translator(dist, line):
             return 1.0 + dist/2.0*line
@@ -66,8 +69,7 @@ class TestPGA:
         # A plane is defined using its homogeneous equation ax + by + cz + d = 0
         def PLANE(a, b, c, d):
             return a*E1 + b*E2 + c*E3 + d*E0
-
-        # PGA points are trivectors.
+        
         E123 = E1^E2^E3
         E032 = E0^E3^E2
         E013 = E0^E1^E3
@@ -91,16 +93,21 @@ class TestPGA:
         def POINT_ON_TORUS(s, t):
             to = TORUS(s, t, 0.25, E1*E2, 0.6, E1*E3)
             return to * E123 * ~to
-
+        pt = POINT_ON_TORUS(0.0, 0.0)
+        assert pt.grades() == {3} or abs(pt(3)) > 1e-10
         # Elements of the even subalgebra (scalar + bivector + pss) of unit length are motors
         ROT = rotor(math.pi/2.0, E1*E2)
-
+        
         # The outer product ^ is the MEET. Here we intersect the yz (x=0) and xz (y=0) planes.
         AXZ = E1 ^ E2                # x=0, y=0 -> z-axis line
 
         # line and plane meet in point. We intersect the line along the z-axis (x=0, y=0) with the xy (z=0) plane.
         ORIG = AXZ ^ E3              # x=0, y=0, z=0 -> origin
-
+        # The z-axis should be a bivector (grade 2)
+        assert AXZ.grades() == {2}
+        # The origin should be a trivector (grade 3) 
+        assert ORIG.grades() == {3}
+        # PGA points are trivectors.
         # We can also easily create points and join them into a line using the regressive (vee, &) product.
         PX = POINT(1, 0, 0)
         LINE = (ORIG.dual()^PX.dual()).dual()             # & = regressive product, JOIN, here, x-axis line.
@@ -112,10 +119,13 @@ class TestPGA:
         ROTATED_LINE = ROT * LINE * ~ROT
         ROTATED_POINT = ROT * PX * ~ROT
         ROTATED_PLANE = ROT * P * ~ROT
+        
+        # Rotation preserves the norm/magnitude
+        assert abs((PX | PX) - (ROTATED_POINT | ROTATED_POINT)) < 1e-10
 
         # See the 3D PGA Cheat sheet for a huge collection of useful formulas
         POINT_ON_PLANE = (P | PX) * P
-
+        assert abs(P | POINT_ON_PLANE) < 1e-10, "Projected point should lie on plane"
         # output some numbers.
         print("a point       :", str(PX))
         print("a line        :", str(LINE))
@@ -126,3 +136,5 @@ class TestPGA:
         print("rotated plane :", str(ROTATED_PLANE))
         print("point on plane:", str(POINT_ON_PLANE.normal()))
         print("point on torus:", str(POINT_ON_TORUS(0.0, 0.0)))
+
+
