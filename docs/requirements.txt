@@ -1,4 +1,4 @@
-# extra requiremenets needed by the docs themselves
+# extra requirements needed by the docs themselves
 # numpydoc==0.4
 pandas
 ipykernel
