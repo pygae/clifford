@@ -46,7 +46,7 @@ Compatibility notes
   storage order is of interest, use ``mv.value[i]`` and ``len(mv)`` respectively. To obtain the
   scalar part of a :class:`MultiVector`, use ``mv[()]`` instead of ``mv[0]``.
 * ``Layout.gradeList`` has been removed. If still needed, it can be recovered as an :class:`ndarray`
-  isntead of a :class:`list` via the private attribute ``layout._basis_blade_order.grades``
+  instead of a :class:`list` via the private attribute ``layout._basis_blade_order.grades``
   (:attr:`BasisBladeOrder.grades`).
 
 Changes in 1.3.x

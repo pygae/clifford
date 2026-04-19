@@ -65,7 +65,7 @@ Issues
 
   The usual, analytic, method for computing inverses (:math:`M^{-1} = \tilde M/(M \tilde M)`
   iff :math:`M\tilde M = {|M|}^2``) fails for those multivectors where ``M*~M`` is not a scalar.
-  It is onl)y used if the ``inv`` method is manually set to point to ``normalInv``.
+  It is only used if the ``inv`` method is manually set to point to ``normalInv``.
 
   My testing suggests that ``laInv`` works.  In the cases where ``normalInv`` works,
   ``laInv`` returns the same result (within ``_eps``).  In all cases,
@@ -73,7 +73,7 @@ Issues
   with.
 
   Of course, a new issue arises with this method.  The inverses found
-  are sometimes dependant on the order of multiplication.  That is::
+  are sometimes dependent on the order of multiplication.  That is::
 
     M.laInv() * M == 1.0
     M * M.laInv() != 1.0
