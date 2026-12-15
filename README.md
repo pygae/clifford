@@ -1,10 +1,10 @@
 [clifford](http://clifford.readthedocs.org/en/latest/): Geometric Algebra for Python
 =========================================================
 
-<h2 align="center">
-  clifford is currently without a maintainer, consider using
-  <a href="https://github.com/tBuLi/kingdon">kingdon</a> as an alternative
-</h2>
+<h3 align="center">
+  clifford is currently without a maintainer<br>
+  Consider <a href="https://github.com/tBuLi/kingdon">kingdon</a> as an alternative.
+</h3>
 
 [![PyPI](https://badgen.net/pypi/v/clifford)](https://pypi.org/project/clifford/)
 [![DOI](https://zenodo.org/badge/26588915.svg)](https://zenodo.org/badge/latestdoi/26588915)

@@ -4,14 +4,15 @@ clifford: Geometric Algebra for Python
 
 .. raw:: html
 
-    <p style="text-align: center; font-size: 1.75em; font-weight: bold; line-height: 1.3;">
-      clifford is currently without a maintainer, consider using
-      <a href="https://github.com/tBuLi/kingdon">kingdon</a> as an alternative
+    <p style="text-align: center; font-size: 1.25em; font-weight: bold; line-height: 1.3;">
+      clifford is currently without a maintainer<br>
+      Consider <a href="https://github.com/tBuLi/kingdon">kingdon</a> as an alternative.
     </p>
 
 .. only:: latex
 
-    **clifford is currently without a maintainer, consider using** `kingdon <https://github.com/tBuLi/kingdon>`__ **as an alternative**
+    | **clifford is currently without a maintainer**
+    | **Consider** `kingdon <https://github.com/tBuLi/kingdon>`__ **as an alternative.**
 
 
 .. ipython::
