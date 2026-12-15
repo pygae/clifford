@@ -2,7 +2,7 @@
 =========================================================
 
 <h3 align="center">
-  clifford is currently without a maintainer<br>
+  clifford is currently <a href="https://github.com/pygae/clifford/issues/436">without a maintainer</a><br>
   Consider <a href="https://github.com/tBuLi/kingdon">kingdon</a> as an alternative.
 </h3>
 

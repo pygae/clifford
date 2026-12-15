@@ -5,13 +5,13 @@ clifford: Geometric Algebra for Python
 .. raw:: html
 
     <p style="text-align: center; font-size: 1.25em; font-weight: bold; line-height: 1.3;">
-      clifford is currently without a maintainer<br>
+      clifford is currently <a href="https://github.com/pygae/clifford/issues/436">without a maintainer</a><br>
       Consider <a href="https://github.com/tBuLi/kingdon">kingdon</a> as an alternative.
     </p>
 
 .. only:: latex
 
-    | **clifford is currently without a maintainer**
+    | **clifford is currently** `without a maintainer <https://github.com/pygae/clifford/issues/436>`__
     | **Consider** `kingdon <https://github.com/tBuLi/kingdon>`__ **as an alternative.**
 
 
