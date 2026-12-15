@@ -3,7 +3,7 @@
 
 <h3 align="center">
   clifford is currently <a href="https://github.com/pygae/clifford/issues/436">without a maintainer</a><br>
-  Consider <a href="https://github.com/tBuLi/kingdon">kingdon</a> as an alternative.
+  Consider <a href="https://kingdon.readthedocs.io/en/stable/">kingdon</a> as an alternative.
 </h3>
 
 [![PyPI](https://badgen.net/pypi/v/clifford)](https://pypi.org/project/clifford/)

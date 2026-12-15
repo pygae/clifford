@@ -6,13 +6,13 @@ clifford: Geometric Algebra for Python
 
     <p style="text-align: center; font-size: 1.25em; font-weight: bold; line-height: 1.3;">
       clifford is currently <a href="https://github.com/pygae/clifford/issues/436">without a maintainer</a><br>
-      Consider <a href="https://github.com/tBuLi/kingdon">kingdon</a> as an alternative.
+      Consider <a href="https://kingdon.readthedocs.io/en/stable/">kingdon</a> as an alternative.
     </p>
 
 .. only:: latex
 
     | **clifford is currently** `without a maintainer <https://github.com/pygae/clifford/issues/436>`__
-    | **Consider** `kingdon <https://github.com/tBuLi/kingdon>`__ **as an alternative.**
+    | **Consider** `kingdon <https://kingdon.readthedocs.io/en/stable/>`__ **as an alternative.**
 
 
 .. ipython::
