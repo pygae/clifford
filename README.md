@@ -1,6 +1,11 @@
 [clifford](http://clifford.readthedocs.org/en/latest/): Geometric Algebra for Python
 =========================================================
 
+<h3 align="center">
+  clifford is currently <a href="https://github.com/pygae/clifford/issues/436">without a maintainer</a><br>
+  Consider <a href="https://kingdon.readthedocs.io/en/stable/">kingdon</a> as an alternative.
+</h3>
+
 [![PyPI](https://badgen.net/pypi/v/clifford)](https://pypi.org/project/clifford/)
 [![DOI](https://zenodo.org/badge/26588915.svg)](https://zenodo.org/badge/latestdoi/26588915)
 [![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/pygae/clifford/master?filepath=examples%2Fg3c.ipynb) 
